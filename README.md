@@ -6,15 +6,13 @@
 
 ![ID](./assets/id-dashboard.svg?v=2)
 
-## Selected work
+![Selected work](./assets/work-header.svg?v=1)
 
-| Project | What it is | Stack | Link |
-| --- | --- | --- | --- |
-| **Valor Cup** | College sports league platform with live scoring, admin and captain panels, polls and awards | Next.js · MongoDB · Vercel | [Live](https://valorcup.vercel.app) |
-| **KREATION** | My web development agency's site, with a full 3D desktop experience | React · Three.js · Vite | [Live](https://kreationdev.in) |
-| **Prashant Pizza** | Pizza shop site with the real menu, cart and a cinematic 3D intro | JavaScript · GSAP · Vercel | [Live](https://prashant-pizza-nu.vercel.app) |
-| **VANTA 2.0** | Real-time temporary chat rooms with calls and voice notes | React · Node/Express · Socket.IO · WebRTC | [Live](https://sanny1921.github.io/vanta2.0/) |
-| **Onion Quality Assessment (SIH)** | AI grading of onion samples from phone photos, with offline history and PDF reports | Kotlin · FastAPI · AI vision | [Repo](https://github.com/Sanny1921/my-onion) |
+[![Valor Cup: college sports league platform](./assets/work-valor-cup.svg?v=1)](https://valorcup.vercel.app) [![KREATION: agency site with a 3D desktop experience](./assets/work-kreation.svg?v=1)](https://kreationdev.in)
+
+[![Prashant Pizza: pizza shop site with the real menu and a 3D intro](./assets/work-prashant-pizza.svg?v=1)](https://prashant-pizza-nu.vercel.app) [![VANTA 2.0: temporary chat rooms with calls and voice notes](./assets/work-vanta.svg?v=1)](https://sanny1921.github.io/vanta2.0/)
+
+[![Onion Quality Assessment (SIH): AI grading of onion samples](./assets/work-onion.svg?v=1)](https://github.com/Sanny1921/my-onion)
 
 ![Connect](./assets/connect.svg?v=2)
 
