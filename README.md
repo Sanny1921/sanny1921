@@ -8,11 +8,11 @@
 
 ![Selected work](./assets/work-header.svg?v=1)
 
-[![Valor Cup: college sports league platform](./assets/work-valor-cup.svg?v=1)](https://valorcup.vercel.app) [![KREATION: agency site with a 3D desktop experience](./assets/work-kreation.svg?v=1)](https://kreationdev.in)
+<p><a href="https://valorcup.vercel.app"><img src="./assets/work-valor-cup.svg?v=1" width="400" alt="Valor Cup: college sports league platform"></a> <a href="https://kreationdev.in"><img src="./assets/work-kreation.svg?v=1" width="400" alt="KREATION: agency site with a 3D desktop experience"></a></p>
 
-[![Prashant Pizza: pizza shop site with the real menu and a 3D intro](./assets/work-prashant-pizza.svg?v=1)](https://prashant-pizza-nu.vercel.app) [![VANTA 2.0: temporary chat rooms with calls and voice notes](./assets/work-vanta.svg?v=1)](https://sanny1921.github.io/vanta2.0/)
+<p><a href="https://prashant-pizza-nu.vercel.app"><img src="./assets/work-prashant-pizza.svg?v=1" width="400" alt="Prashant Pizza: pizza shop site with the real menu and a 3D intro"></a> <a href="https://sanny1921.github.io/vanta2.0/"><img src="./assets/work-vanta.svg?v=1" width="400" alt="VANTA 2.0: temporary chat rooms with calls and voice notes"></a></p>
 
-[![Onion Quality Assessment (SIH): AI grading of onion samples](./assets/work-onion.svg?v=1)](https://github.com/Sanny1921/my-onion)
+<p><a href="https://github.com/Sanny1921/my-onion"><img src="./assets/work-onion.svg?v=1" width="804" alt="Onion Quality Assessment (SIH): AI grading of onion samples"></a></p>
 
 ![Connect](./assets/connect.svg?v=2)
 
