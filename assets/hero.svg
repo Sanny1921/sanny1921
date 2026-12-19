@@ -8,8 +8,8 @@
 @keyframes h-caretoff{to{opacity:0}}
 .h-rise{animation:h-rise 1s cubic-bezier(.2,.8,.2,1) 1s both}
 @keyframes h-rise{from{transform:translateY(86px);opacity:0}to{transform:translateY(0);opacity:1}}
-.h-role{animation:h-rolecy 9s linear 2s infinite both}
-@keyframes h-rolecy{0%{opacity:0}2%{opacity:1}32%{opacity:1}33.4%{opacity:0}100%{opacity:0}}
+.h-role{animation:h-rolecy 6s linear 0s infinite both}
+@keyframes h-rolecy{0%{opacity:0}2%{opacity:1}47%{opacity:1}49%{opacity:0}100%{opacity:0}}
 .h-fade1{animation:h-fade .8s ease 1.7s both} .h-fade2{animation:h-fade .8s ease 2s both}
 @keyframes h-fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 
@@ -35,7 +35,7 @@
 <g clip-path="url(#h-nameclip)"><g class="h-rise">
 <text x="44" y="160" font-family="SG" font-weight="700" font-size="62" letter-spacing="1" fill="#DCE8DF">SUNNY <tspan fill="#B5F36D">TIWARI</tspan></text>
 </g></g>
-<text class="h-role" style="animation-delay:0s" x="46" y="212" font-family="JM" font-size="17" fill="#B5F36D" opacity="1">// Web Developer</text><text class="h-role" style="animation-delay:4.5s" x="46" y="212" font-family="JM" font-size="17" fill="#B5F36D" opacity="0">// Works @ KREATION</text>
+<text class="h-role" style="animation-delay:0s" x="46" y="212" font-family="JM" font-size="17" fill="#B5F36D" opacity="1">// Web Developer</text><text class="h-role" style="animation-delay:3s" x="46" y="212" font-family="JM" font-size="17" fill="#B5F36D" opacity="0">// Works @ KREATION</text>
 <g class="h-fade1">
 <text x="46" y="252" font-family="IN" font-weight="400" font-size="16.5" fill="#DCE8DF">I build websites and web apps for real businesses,</text>
 <text x="46" y="274" font-family="IN" font-weight="400" font-size="16.5" fill="#8A9B8E">and ship side projects that keep me learning.</text>
