@@ -10,7 +10,7 @@
 
 <p><a href="https://valorcup.vercel.app"><img src="./assets/work-valor-cup.svg?v=1" width="400" alt="Valor Cup: college sports league platform"></a> <a href="https://kreationdev.in"><img src="./assets/work-kreation.svg?v=1" width="400" alt="KREATION: agency site with a 3D desktop experience"></a></p>
 
-<p><a href="https://prashant-pizza-nu.vercel.app"><img src="./assets/work-prashant-pizza.svg?v=1" width="400" alt="Prashant Pizza: pizza shop site with the real menu and a 3D intro"></a> <a href="https://sanny1921.github.io/vanta2.0/"><img src="./assets/work-vanta.svg?v=1" width="400" alt="VANTA 2.0: temporary chat rooms with calls and voice notes"></a></p>
+<p><a href="https://prashant-pizza-nu.vercel.app"><img src="./assets/work-prashant-pizza.svg?v=1" width="400" alt="Prashant Pizza: pizza shop site with the real menu and a 3D intro"></a> <a href="https://vanta2-0.vercel.app"><img src="./assets/work-vanta.svg?v=1" width="400" alt="VANTA 2.0: temporary chat rooms with calls and voice notes"></a></p>
 
 <p><a href="https://github.com/Sanny1921/my-onion"><img src="./assets/work-onion-card.svg?v=1" width="400" alt="Onion Quality Assessment (SIH): AI grading of onion samples"></a></p>
 
