@@ -6,13 +6,14 @@
 
 ![ID](./assets/id-dashboard.svg?v=2)
 
-![Selected work](./assets/work-header.svg?v=1)
+![Selected work](./assets/work-header.svg?v=2)
 
-<p><a href="https://valorcup.vercel.app"><img src="./assets/work-valor-cup.svg?v=1" width="400" alt="Valor Cup: college sports league platform"></a> <a href="https://kreationdev.in"><img src="./assets/work-kreation.svg?v=1" width="400" alt="KREATION: agency site with a 3D desktop experience"></a></p>
-
-<p><a href="https://prashant-pizza-nu.vercel.app"><img src="./assets/work-prashant-pizza.svg?v=1" width="400" alt="Prashant Pizza: pizza shop site with the real menu and a 3D intro"></a> <a href="https://vanta2-0.vercel.app"><img src="./assets/work-vanta.svg?v=1" width="400" alt="VANTA 2.0: temporary chat rooms with calls and voice notes"></a></p>
-
-<p><a href="https://github.com/Sanny1921/my-onion"><img src="./assets/work-onion-card.svg?v=1" width="400" alt="Onion Quality Assessment (SIH): AI grading of onion samples"></a></p>
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| **Valor Cup** | College sports league platform with live scoring, admin and captain panels, polls and awards | Next.js · MongoDB · Vercel | [Live](https://valorcup.vercel.app) |
+| **KREATION** | My agency's site: a 3D chrome desktop experience for the web work we ship | React · Three.js · Vite | [Live](https://kreationdev.in) |
+| **VANTA 2.0** | Temporary chat rooms with calls and voice notes. No account, no history | React · Node · Socket.IO · WebRTC | [Live](https://vanta2-0.vercel.app) |
+| **Box Cricket League** | Box cricket league site with live ball-by-ball scoring, points table and a player auction | React · Node · Postgres · Render | [Live](https://box-cricket-league.onrender.com) |
 
 ![Connect](./assets/connect-grid.svg?v=1)
 
